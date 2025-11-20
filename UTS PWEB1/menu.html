@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu & Order - Cafe Mey</title>
+
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Konfigurasi Tailwind agar konsisten dengan index.html
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bg-main': '#fff7ef',
+                        'brown-900': '#3b2f2f',
+                        'brown-800': '#6b4a3a',
+                        'accent': '#d99a5b',
+                        'muted': '#7a6f6f',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Miniver', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fff7ef; color: #3b2f2f; }
+        .logo span { color: #d99a5b; }
+        .menu-box img { transition: transform 0.3s ease; }
+        .menu-box:hover img { transform: scale(1.05); }
+    </style>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-heading text-brown-900 logo">Cafe Mey<span>.</span></a>
+            <ul class="flex space-x-4 items-center">
+                <li><a href="index.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Home</a></li>
+                <li><a href="menu.html" class="text-white bg-brown-900 px-3 py-2 rounded-xl font-medium">Menu & Order</a></li>
+                <li class="hidden md:block"><a href="register.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Register</a></li>
+                <li><a href="pemesanan.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Checkout</a></li>
+                <li class="hidden md:block"><a href="kontak.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MENU -->
+    <main class="flex-grow container mx-auto px-6 py-12">
+        <div class="text-center mb-10">
+            <h2 class="text-4xl font-bold text-brown-900 mb-2">Katalog Produk E-commerce</h2>
+            <p class="text-lg text-muted">Pilih item favorit Anda dan lanjutkan ke halaman Checkout untuk pemesanan.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+            <!-- Kopi Panas: Cappuccino -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu 2.jpeg" alt="expresso" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">expresso</h3>
+                <p class="text-sm text-muted mb-3">Espresso yang disajikan dengan tambahan susu yang diuapkan (steamed milk) dan diberi lapisan busa susu tebal di bagian atasnya.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 16.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+            <!-- Kopi Dingin: Iced Mocha Latte -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu4.jpeg" alt="Cappuccino" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">Cappuccino</h3>
+                <p class="text-sm text-muted mb-3">Minuman espresso klasik yang dicampur dengan susu yang diuapkan (steamed milk) dan ditutup dengan lapisan busa susu yang tebal.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 15.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+            <!-- Makanan Berat: Pasta Bolognese -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu 6.jpeg" alt="Mocha" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">Mocha</h3>
+                <p class="text-sm text-muted mb-3">Espresso yang dicampur dengan cokelat (biasanya cokelat syrup atau cokelat bubuk), kemudian ditambahkan susu yang diuapkan (steamed milk), dan biasanya diberi whipped cream atau latte art di atasnya.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 15.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+            <!-- Makanan Ringan: Butter Croissant -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu 7.jpg" alt="Lattte" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">Latte</h3>
+                <p class="text-sm text-muted mb-3">Espresso yang dicampur dengan susu yang diuapkan (steamed milk) dalam jumlah lebih banyak, dengan lapisan busa susu tipis di bagian atasnya.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 16.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+             <!-- Signature Drink: Es Kopi Mey -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu 5.jpeg" alt="Nasi Goreng" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">Nasi Goreng</h3>
+                <p class="text-sm text-muted mb-3">Hidangan nasi yang digoreng bersama bumbu seperti bawang, kecap, dan rempah, kemudian ditambah isian seperti telur, ayam, atau sayuran, dan disajikan dengan pelengkap seperti acar atau kerupuk.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 25.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+             <!-- Tea: Earl Grey Tea -->
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu1.jpeg" alt="churros" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">churros</h3>
+                <p class="text-sm text-muted mb-3">Adonan goreng berbentuk panjang yang digoreng hingga renyah, kemudian dilapisi gula dan kayu manis, serta biasanya disajikan dengan saus celup seperti cokelat leleh.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 18.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+
+            <div class="menu-box bg-white p-6 rounded-xl text-center shadow-lg transition duration-300 hover:shadow-xl">
+                <img src="menu 3.jpeg" alt="Chicken Katsu" class="w-full h-40 object-cover mx-auto mb-4 rounded-lg">
+                <h3 class="text-xl font-semibold mb-1 text-brown-900">Chicken Katsu</h3>
+                <p class="text-sm text-muted mb-3">Dada ayam yang dilapisi tepung roti (breadcrumbs) kemudian digoreng hingga berwarna keemasan dan renyah, biasanya disajikan dengan saus katsu atau saus khas Jepang lainnya.</p>
+                <span class="block text-2xl font-bold text-brown-800 mb-3">Rp 25.000</span>
+                <a href="pemesanan.html" class="inline-flex items-center justify-center w-full px-4 py-2 bg-accent text-white rounded-full font-semibold hover:bg-brown-800 transition duration-200 text-sm">
+                    <i class="fas fa-shopping-cart mr-2"></i> Add to Cart
+                </a>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-8 mt-10 border-t border-gray-100 bg-white">
+        <p class="text-muted text-sm">Cafe Mey E-commerce | Didesain untuk UTS P.web1 | &copy; 2024</p>
+    </footer>
+
+</body>
+</html>

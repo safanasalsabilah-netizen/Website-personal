@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Website</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <!-- Swiper Slider -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Cafe Mey<span>.</span></a>
+
+           <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#special">Special</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#review">Reviews</a></li>
+                <li><a href="#book">Book</a></li>
+                <!-- TAMBAHKAN LINK INI -->
+                <li><a href="register.html">Register</a></li>
+                <!-- Opsional: Ganti Book menjadi pemesanan/checkout -->
+                <li><a href="pemesanan.html">Checkout</a></li> 
+            </ul>
+
+            <div id="menuBtn" class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="home" id="home">
+        <div class="home-text" data-aos="fade-right">
+            <h1>Awali Harimu dengan<br>Secangkir Kebahagiaan</h1>
+            <p>
+                “Diseduh sepenuh hati, disajikan dengan penuh cinta. Nikmati rasa sempurna di setiap pagi.”
+            </p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+
+        <div class="home-img" data-aos="zoom-in">
+            <img src="HOT_SWEET_COFFEE-removebg-preview.png" alt="">
+        </div>
+    </section>
+
+    <!-- SPECIAL MENU -->
+    <section class="special" id="special">
+        <div class="heading">
+            <h2>Menu Spesial Hari Ini</h2>
+        </div>
+
+        <div class="special-container">
+            <div class="special-box" data-aos="zoom-in">
+                <img src="menu 5.jpeg" alt="">
+                <h3>Nasi goreng</h3>
+                <p>Gurih, aromatik, dan dimasak dengan sempurna.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+
+            <div class="special-box" data-aos="zoom-in" data-aos-delay="150">
+                <img src="menu 3.jpeg" alt="">
+                <h3>Chicken katsu</h3>
+                <p>Tekstur renyah dengan rasa lembut di setiap gigitan.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+
+            <div class="special-box" data-aos="zoom-in" data-aos-delay="300">
+                <img src="menu1.jpeg" alt="">
+                <h3>churros</h3>
+                <p>Renyah, manis, dan makin nikmat dengan celupan cokelat.</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-img" data-aos="fade-right">
+            <img src="Visa in Europe.jpeg" alt="">
+        </div>
+
+        <div class="about-text" data-aos="fade-left">
+            <h2>Our Story</h2>
+            <p>
+                Cafe Mey didirikan dengan satu misi: menghadirkan pengalaman kuliner terbaik melalui kopi pilihan, makanan lezat, dan camilan favorit. Kami menyajikan semuanya dengan kualitas premium dan rasa yang selalu membuat pelanggan kembali lagi.
+            </p>
+            <p>
+                Cafe Mey menyajikan berbagai hidangan, minuman, dan camilan yang diracik dengan standar kualitas tinggi demi pengalaman terbaik bagi Anda.
+            </p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+        <div class="heading">
+            <h2>Our Menu</h2>
+        </div>
+
+        <div class="menu-container">
+
+            <div class="menu-box" data-aos="fade-up">
+                <img src="menu4.jpeg" alt="">
+                <h3>Cappuccino</h3>
+                <p>Rich and foamy classic cappuccino.</p>
+                <span>15k</span>
+            </div>
+
+            <div class="menu-box" data-aos="fade-up" data-aos-delay="150">
+                <img src="menu 6.jpeg" alt="">
+                <h3>Mocha</h3>
+                <p>Chocolate flavored delight.</p>
+                <span>15k</span>
+            </div>
+
+            <div class="menu-box" data-aos="fade-up" data-aos-delay="300">
+                <img src="menu 7.jpg" alt="">
+                <h3>Latte</h3>
+                <p>Smooth and creamy milk coffee.</p>
+                <span>16k</span>
+            </div>
+
+            <div class="menu-box" data-aos="fade-up" data-aos-delay="450">
+                <img src="menu 2.jpeg" alt="">
+                <h3>Espresso</h3>
+                <p>Strong and bold espresso shot.</p>
+                <span>16k</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REVIEWS (SLIDER) -->
+    <section class="review" id="review">
+        <div class="heading">
+            <h2>Customer Reviews</h2>
+        </div>
+
+        <div class="swiper review-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide box">
+                    <img src="download (5).jpeg" alt="">
+                    <p>"Best coffee shop! Amazing taste and cozy vibes."</p>
+                    <h3>Sarah</h3>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="download (6).jpeg" alt="">
+                    <p>"I love their cappuccino! Definitely recommended."</p>
+                    <h3>Eka</h3>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="download (7).jpeg" alt="">
+                    <p>"A beautiful place to enjoy my latte every morning!"</p>
+                    <h3>Yuswo Dyah</h3>
+                </div>
+
+            </div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- BOOK TABLE -->
+    <section class="book" id="book">
+        <div class="heading">
+            <h2>Book a Table</h2>
+        </div>
+
+        <form class="book-form" data-aos="fade-up">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="number" placeholder="Number of People">
+            <button class="btn">Book Now</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 Coffee Shop | All Rights Reserved</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+    <!-- AOS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            offset: 80,
+        });
+    </script>
+
+    <!-- Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".review-slider", {
+            loop: true,
+            grabCursor: true,
+            autoplay: {
+                delay: 3000,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    </script>
+
+</body>
+</html>

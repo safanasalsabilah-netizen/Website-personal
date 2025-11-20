@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Member - Cafe Mey</title>
+
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Konfigurasi Tailwind agar konsisten dengan index.html
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bg-main': '#fff7ef',
+                        'brown-900': '#3b2f2f',
+                        'brown-800': '#6b4a3a',
+                        'accent': '#d99a5b',
+                        'muted': '#7a6f6f',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Miniver', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fff7ef; color: #3b2f2f; }
+        .logo span { color: #d99a5b; }
+        .form-input { 
+            @apply p-3 rounded-lg border border-gray-200 w-full focus:ring-1 focus:ring-accent focus:border-accent outline-none text-sm bg-white;
+        }
+    </style>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-heading text-brown-900 logo">Cafe Mey<span>.</span></a>
+            <ul class="flex space-x-4 items-center">
+                <li><a href="index.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Home</a></li>
+                <li><a href="menu.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Menu & Order</a></li>
+                <li class="hidden md:block"><a href="register.html" class="text-white bg-brown-900 px-3 py-2 rounded-xl font-medium">Register</a></li>
+                <li><a href="pemesanan.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Checkout</a></li>
+                <li class="hidden md:block"><a href="kontak.html" class="text-brown-900 hover:bg-accent hover:text-white px-3 py-2 rounded-xl font-medium transition duration-200">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- FORMULIR 1: PENDAFTARAN MEMBER -->
+    <main class="flex-grow container mx-auto px-6 py-12 flex justify-center items-start">
+        <div class="w-full max-w-lg bg-white p-8 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-bold text-brown-900 text-center mb-2">Formulir Pendaftaran Member</h2>
+            <p class="text-center text-muted mb-6 text-base">Dapatkan diskon eksklusif 15% untuk transaksi pertama Anda!</p>
+            
+            <form action="#" method="POST" id="registerForm">
+                <div class="space-y-4">
+                    <input type="text" placeholder="Nama Lengkap *" required class="form-input">
+                    <input type="email" placeholder="Email Aktif *" required class="form-input">
+                    <input type="tel" placeholder="Nomor Telepon (WhatsApp) *" required class="form-input">
+                    <input type="password" placeholder="Buat Password *" required class="form-input">
+                    
+                    <select required class="form-input">
+                        <option value="" disabled selected>Pilih Domisili Kota *</option>
+                        <option value="jakarta">Jakarta</option>
+                        <option value="surabaya">Surabaya</option>
+                        <option value="malang">Malang</option>
+                        <option value="bandung">Bandung</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+    
+                    <div class="flex items-center mt-4">
+                        <input type="checkbox" id="syarat" required class="mr-2 h-4 w-4 text-accent border-gray-300 rounded focus:ring-accent">
+                        <label for="syarat" class="text-sm text-muted">Saya setuju dengan Syarat & Ketentuan *</label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="w-full mt-8 p-3 rounded-full bg-brown-900 text-white font-semibold cursor-pointer transition duration-200 shadow-xl hover:-translate-y-1 hover:shadow-2xl">Daftar Sekarang</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-8 mt-10 border-t border-gray-100 bg-white">
+        <p class="text-muted text-sm">Cafe Mey E-commerce | Didesain untuk UTS P.web1 | &copy; 2024</p>
+    </footer>
+
+    <!-- Logika Form Submit -->
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formContainer = this.parentElement;
+
+            // Hapus pesan sukses sebelumnya
+            const prevMessage = formContainer.querySelector('.success-message');
+            if (prevMessage) { prevMessage.remove(); }
+            
+            // Tampilkan pesan sukses di atas formulir
+            const successMessage = document.createElement('div');
+            successMessage.className = 'success-message bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative mb-4 text-sm font-medium';
+            successMessage.innerHTML = 'Pendaftaran Berhasil! <span class="font-bold">Selamat datang!</span> Anda mendapatkan diskon 15% untuk transaksi pertama.';
+            
+            formContainer.insertBefore(successMessage, formContainer.firstChild);
+            
+            // Reset formulir setelah dikirim
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
